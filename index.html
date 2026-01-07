@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Mon site web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Ma page Web</h1>
+    <p>HTML • CSS • JavaScript</p>
+</header>
+
+<main>
+
+    <!-- Bouton prénom -->
+    <section>
+        <h2>Bouton interactif</h2>
+        <input type="text" id="prenom" placeholder="Entre ton prénom">
+        <button id="btnBonjour">Clique moi !</button>
+        <p id="resultat"></p>
+    </section>
+
+    <!-- Compteur + Easter Egg -->
+    <section>
+        <h2>Compteur</h2>
+        <p id="count">0</p>
+        <button id="btnPlus">+1</button>
+        <button id="btnMoins">-1</button>
+        <div id="overlay67">
+            <img id="easterEgg" src="Images/Easteregg67GIF.gif" alt="Easter Egg">
+        </div>
+    </section>
+
+    <!-- Champ de texte -->
+    <section>
+        <h2>Champ de texte</h2>
+        <div id= "overlayLink"></div>
+        <input type="text" id="nameInput" placeholder="Ton prénom">
+        <p id="message"></p>
+    </section>
+
+    <!-- Mode sombre + Boo -->
+    <section>
+        <h2>Mode sombre</h2>
+        <button id="toggleTheme">Changer de thème</button>
+    </section>
+
+</main>
+
+<footer>
+    <p>Page perso d'entraînement, créée par moi😏</p>
+</footer>
+
+<!-- Boo image en JPG -->
+<img id="boo" src="Images/boo.jpg" alt="Boo">
+
+<script src="script.js"></script>
+</body>
+</html>
